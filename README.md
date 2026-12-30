@@ -21,10 +21,6 @@
     Focused on clean UI design, responsive frontend architecture, and practical full-stack systems.
   </p>
 
-  <a href="https://github.com/adarshdas13" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/github/followers/adarshdas13?style=for-the-badge&logo=github&color=0d1117" alt="GitHub Followers">
-  </a>
-  &nbsp;
   <a href="https://www.linkedin.com/in/adarshdas13/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
@@ -149,30 +145,14 @@ Artisanal pizzeria and gourmet kitchen website featuring fast online ordering, c
 
 ---
 
-## GitHub Streak
-
-<div align="center">
-
-  <img
-    width="100%"
-    src="https://streak-stats.demolab.com/?user=adarshdas13&hide_border=true&background=0A0F0D&stroke=2A3A32&ring=7EE2A8&fire=F2E3B3&currStreakLabel=7EE2A8&sideLabels=A7C4B5&currStreakNum=FAFAFA&sideNums=FAFAFA&dates=A7C4B5&titleColor=7EE2A8&card_width=1180"
-    alt="Adarsh's GitHub Streak Stats">
-
-</div>
-
----
-
-## Contribution Graph
-
-<div align="center">
-  <img src="https://ghchart.rshah.org/28c840/adarshdas13" alt="Adarsh's Contribution Graph" width="100%">
-</div>
-
----
-
 ## Connect with Me
 
 <div align="center">
+
+  <p>
+    <strong>Open to Full-Stack / Frontend Internships &amp; Custom Web App Builds</strong><br>
+    Looking for an intern ready to ship, or need a fast, modern web application built from scratch? Let's talk.
+  </p>
 
   <a href="https://github.com/adarshdas13" target="_blank" rel="noopener noreferrer">
     <img
