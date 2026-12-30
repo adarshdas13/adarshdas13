@@ -1,103 +1,200 @@
+<!-- Profile Banner -->
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/adarshdas13/adarshdas13/main/profile-dark.svg">
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/adarshdas13/adarshdas13/main/profile-light.svg">
+  <img
+    alt="Adarsh Das — profile.sh --live"
+    src="https://raw.githubusercontent.com/adarshdas13/adarshdas13/main/profile-light.svg"
+    width="100%">
+</picture>
+
+<div align="center">
+
+  <h1>Hi, I'm Adarsh Das</h1>
+  <p><strong>Integrated MCA Student | Full-Stack Developer</strong></p>
+  <p>
+    Building modern web applications while exploring Artificial Intelligence, Cybersecurity, and Software Engineering.
+    Focused on clean UI design, responsive frontend architecture, and practical full-stack systems.
+  </p>
+
+  <a href="https://github.com/adarshdas13" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/github/followers/adarshdas13?style=for-the-badge&logo=github&color=0d1117" alt="GitHub Followers">
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/adarshdas13/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  &nbsp;
+  <a href="mailto:adarshdas807@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=adarshdas13&style=for-the-badge&color=0b3d2e" alt="Profile Views">
+
+</div>
+
+---
+
+## About Me
+
+- **Education & Background:** Integrated MCA student at **Amrita Vishwa Vidyapeetham**, based in **Mysuru, India**.
+- **Full-Stack Web Development:** Designing and building end-to-end applications across JavaScript, TypeScript, React, Vite, Node.js, Express, and MongoDB.
+- **Frontend Architecture & UI:** Crafting responsive, accessible, and interactive interfaces with Tailwind CSS, GSAP, Swiper.js, and modern CSS.
+- **Backend & Data Layer:** Building REST APIs with JWT authentication and working across MongoDB, SQLite, and SQL databases.
+- **Exploring New Frontiers:** Actively diving into **AI/ML**, **Cybersecurity**, and **Game Development** alongside core software engineering.
+- **Open to Opportunities:** Currently open to software engineering and full-stack internships — learning, building, and shipping.
+
+---
+
+## Featured Projects
+
+### 01. SamadhanScan — Flagship Project `In Progress · PWA`
+
+> **Mobile-first Progressive Web App** designed for everyday citizens, daily commuters, and local residents across Indian cities who face literacy or typing barriers when interacting with municipal authorities.
+
+- **Primary Technologies:** `React` `Vite` `Tailwind CSS` `PWA`
+- **Links:** [Source Code](https://github.com/adarshdas13/SamadhanScan) · [Live Demo](https://samadhan-scan.vercel.app)
+
+---
+
+### 02. Shinshu FinDash `Live`
+
+Multi-page personal finance dashboard for tracking accounts, transactions, and investments with a clean, responsive interface.
+
+- **Primary Technologies:** `React` `Vite` `Tailwind CSS` `JavaScript`
+- **Links:** [Source Code](https://github.com/adarshdas13/shinshu-findash) · [Live Demo](https://shinshu.netlify.app)
+
+### 03. Pokédex OS `Live`
+
+Authentic, retro-modern handheld Pokédex web encyclopedia powered by the PokeAPI, complete with interactive hardware-inspired navigation.
+
+- **Primary Technologies:** `HTML5` `CSS3` `JavaScript` `PokeAPI`
+- **Links:** [Source Code](https://github.com/adarshdas13/pokedex-os) · [Live Demo](https://pokeos.netlify.app/)
+
+### 04. NASA Astronomy Picture of the Day `Live`
+
+Modern web application built with React and Vite that interfaces with NASA's Open APIs to present daily astronomical imagery, videos, and scientific explanations.
+
+- **Primary Technologies:** `React` `Vite` `Tailwind CSS` `NASA API`
+- **Links:** [Source Code](https://github.com/adarshdas13/nasa-apod-app) · [Live Demo](https://apod-nasa-reactproject.netlify.app/)
+
+### 05. Kairos Ed `Live`
+
+Modern EdTech website designed to make online learning more engaging, structured, and accessible across devices.
+
+- **Primary Technologies:** `HTML5` `CSS3` `JavaScript`
+- **Links:** [Source Code](https://github.com/adarshdas13/kairos-ed) · [Live Demo](https://kairosed.netlify.app)
+
+### 06. Pulp 3D — Slider Website `Live`
+
+Interactive landing page featuring synchronized dual-Swiper 3D sliders, dynamic CSS mask animations, GSAP typography effects, and a mobile-friendly slide-out navigation menu.
+
+- **Primary Technologies:** `HTML5` `CSS3` `JavaScript` `GSAP` `Swiper.js`
+- **Links:** [Source Code](https://github.com/adarshdas13/3d-slider) · [Live Demo](https://pulp-3d.netlify.app/)
+
+### 07. Evara — E-Commerce Platform `Live`
+
+Multipage e-commerce web application featuring dynamic product cataloging, cart management, and a responsive shopping experience.
+
+- **Primary Technologies:** `HTML5` `CSS3` `JavaScript`
+- **Links:** [Source Code](https://github.com/adarshdas13/evara-ecom) · [Live Demo](https://evaraecom.netlify.app/)
+
+### 08. Anteiku Sushi `Live`
+
+Modern, fully responsive sushi restaurant landing page built with clean interactive UI layouts and fast Vite bundling.
+
+- **Primary Technologies:** `HTML5` `CSS3` `JavaScript` `Vite`
+- **Links:** [Source Code](https://github.com/adarshdas13/sushi-theme) · [Live Demo](https://anteiku-sushi.netlify.app/)
+
+### 09. Futaba Daycare `Live`
+
+Modern, accessible business web interface designed with intuitive layout structures and user experience best practices.
+
+- **Primary Technologies:** `HTML5` `CSS3` `JavaScript`
+- **Links:** [Source Code](https://github.com/adarshdas13/futaba-daycare) · [Live Demo](https://futaba-daycare.netlify.app/)
+
+### 10. Baratie `Live`
+
+Artisanal pizzeria and gourmet kitchen website featuring fast online ordering, crowd-favorite menu items, signature dish showcases, and customer reviews.
+
+- **Primary Technologies:** `HTML5` `CSS3` `Bootstrap`
+- **Links:** [Source Code](https://github.com/adarshdas13/baratie) · [Live Demo](https://baratie-food.netlify.app/)
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+| Category | Technologies |
+|:---|:---|
+| **Languages** | `JavaScript` `TypeScript` `Java` `Python` `C` `C++` |
+| **Frontend** | `React` `Vite` `Tailwind CSS` `Bootstrap` `HTML5` `CSS3` |
+| **Backend & Auth** | `Node.js` `Express.js` `REST APIs` `JWT` |
+| **Databases** | `MongoDB` `SQLite` `SQL` |
+| **Stacks & Runtimes** | `MERN Stack` `npm` `Bun` |
+| **Tools & Design** | `VS Code` `Git` `GitHub` `Figma` `Android Studio` `Antigravity` |
+
+<br>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=180&section=header&text=Adarsh%20Das%20•%20Full-Stack%20Developer&fontSize=22&fontColor=ffffff&animation=typing&fontAlignY=65" width="100%" />
+  <img src="https://skillicons.dev/icons?i=js,ts,java,py,c,cpp,react,vite,tailwind,bootstrap,html,css,nodejs,express,mongodb,sqlite,mysql,npm,bun,vscode,git,github,figma,androidstudio&perline=8" alt="Tech Stack Icons">
 </p>
 
-<p align="center">
-  <a href="https://github.com/adarshdas13"><img src="https://img.shields.io/github/followers/adarshdas13?style=for-the-badge&logo=github&color=0d1117" /></a>
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
-  <img src="https://komarev.com/ghpvc/?username=adarshdas13&style=for-the-badge&color=blue" />
-</p>
-
-<p align="center">
-  <em>Building modern web applications while exploring Artificial Intelligence and Software Engineering.</em>
-</p>
+</div>
 
 ---
 
-## 🚀 About Me
+## GitHub Streak
 
-- 💻 Computer Science student passionate about building performant, modern web software.
-- 🌐 Focused on clean UI design, responsive frontend architecture, and full-stack systems.
-- 💡 Believer in continuous learning through hands-on project creation and problem-solving.
+<div align="center">
 
----
+  <img
+    width="100%"
+    src="https://streak-stats.demolab.com/?user=adarshdas13&hide_border=true&background=0A0F0D&stroke=2A3A32&ring=7EE2A8&fire=F2E3B3&currStreakLabel=7EE2A8&sideLabels=A7C4B5&currStreakNum=FAFAFA&sideNums=FAFAFA&dates=A7C4B5&titleColor=7EE2A8&card_width=1180"
+    alt="Adarsh's GitHub Streak Stats">
 
-## 💻 Tech Stack
-
-- **Languages:** ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-- **Frontend:** ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-- **Backend & Database:** ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-- **Package Managers & Runtimes:** ![npm](https://img.shields.io/badge/npm-CB3837?style=flat&logo=npm&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-000000?style=flat&logo=bun&logoColor=white)
-- **Architecture & Stacks:** ![MERN Stack](https://img.shields.io/badge/MERN--Stack-000000?style=flat&logo=mongodb&logoColor=47A248)
-- **IDEs & Tools:** ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat&logo=android-studio&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) ![Antigravity](https://img.shields.io/badge/Antigravity-61DAFB?style=flat&logo=atom&logoColor=white)
+</div>
 
 ---
 
-## 📌 Featured Projects
+## Contribution Graph
 
-### 🧑‍🚀 **NASA Astronomy Picture of the Day**
-> A modern, high-performance web application built with React and Vite that interfaces with NASA's Open APIs to present daily astronomical imagery, videos, and scientific explanations.
-
-- **Tech:** `React` • `Tailwind CSS` • `JavaScript`
-- 📂 [Repository](https://github.com/adarshdas13/nasa-apod-app) &nbsp;|&nbsp; 🌐 [Live Demo](https://apod-nasa-reactproject.netlify.app/)
+<div align="center">
+  <img src="https://ghchart.rshah.org/28c840/adarshdas13" alt="Adarsh's Contribution Graph" width="100%">
+</div>
 
 ---
 
-### 🛒 **Evara — E-Commerce Platform**
-> A full-stack e-commerce web application featuring dynamic product cataloging, cart management, and a responsive shopping experience.
+## Connect with Me
 
-- **Tech:** `HTML` • `CSS` • `JavaScript`
-- 📂 [Repository](https://github.com/adarshdas13/evara-ecom) &nbsp;|&nbsp; 🌐 [Live Demo](https://evaraecom.netlify.app/)
+<div align="center">
 
----
+  <a href="https://github.com/adarshdas13" target="_blank" rel="noopener noreferrer">
+    <img
+      src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"
+      alt="GitHub">
+  </a>
+  &nbsp;
 
-### 🍣 **Anteiku Sushi Website**
-> A modern, fully responsive sushi restaurant landing page built with clean interactive UI layouts.
+  <a href="https://www.linkedin.com/in/adarshdas13/" target="_blank" rel="noopener noreferrer">
+    <img
+      src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+      alt="LinkedIn">
+  </a>
+  &nbsp;
 
-- **Tech:** `HTML` • `CSS` • `JavaScript` • `Vite`
-- 📂 [Repository](https://github.com/adarshdas13/sushi-theme) &nbsp;|&nbsp; 🌐 [Live Demo](https://anteiku-sushi.netlify.app/)
+  <a href="mailto:adarshdas807@gmail.com">
+    <img
+      src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"
+      alt="Gmail">
+  </a>
 
----
-
-### 🍎 **Pulp 3D — Slider Website**
-> An interactive landing page featuring synchronized dual-Swiper 3D sliders, dynamic CSS mask animations, and GSAP typography effects.
-
-- **Tech:** `HTML` • `CSS` • `JavaScript` • `GSAP` • `Swiper.js`
-- 📂 [Repository](https://github.com/adarshdas13/3d-slider) &nbsp;|&nbsp; 🌐 [Live Demo](https://pulp-3d.netlify.app/)
-
----
-
-### 🏡 **Futaba Daycare Website**
-> A modern, accessible business web interface designed with intuitive layout structures and user experience best practices.
-
-- **Tech:** `HTML` • `CSS` • `JavaScript`
-- 📂 [Repository](https://github.com/adarshdas13/futaba_daycare) &nbsp;|&nbsp; 🌐 [Live Demo](https://futaba-daycare.netlify.app/)
-
----
-
-### 🍕 **Baratie**
-> An artisanal pizzeria and gourmet kitchen featuring fast online ordering, crowd-favorite menu items, signature dish showcases, and customer reviews.
-
-- **Tech:** `HTML` • `CSS` • `BootStrap`
-- 📂 [Repository](https://github.com/adarshdas13/baratie) &nbsp;|&nbsp; 🌐 [Live Demo](https://baratie-food.netlify.app/)
-
----
-
-## 📊 Activity & Streak
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adarshdas13&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Adarsh's GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adarshdas13&theme=tokyonight&hide_border=true&background=0d1117&mode=weekly" alt="Weekly GitHub Streak" width="48%" />
-</p>
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/209ce2/adarshdas13" alt="Adarsh's Contribution Graph" width="100%" />
-</p>
-
----
-
-<p align="center">
+  <br><br>
   <em>while(alive) { learn(); build(); improve(); }</em>
-</p>
+
+</div>
